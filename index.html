@@ -5,9 +5,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sổ tay tiếng Trung của O Linh</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#B83A32">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sổ lớp">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<script>
+(function(){var seen={};function show(m){if(seen[m])return;seen[m]=1;try{var d=document.createElement("div");d.style.cssText="position:relative;z-index:99;background:#FBEBE4;color:#8a2c12;border:1px dashed #C9512A;border-radius:10px;padding:10px 12px;margin:10px;font:13px/1.4 system-ui;white-space:pre-wrap;word-break:break-word";d.textContent="Lỗi khi tải trang: "+m;document.body&&document.body.prepend(d);}catch(e){}}
+window.addEventListener("error",function(e){show((e.message||"")+" @"+(e.lineno||"")+":"+(e.colno||""));});
+window.addEventListener("unhandledrejection",function(e){show("Promise: "+(e.reason&&(e.reason.message||e.reason)));});})();
+if("serviceWorker" in navigator){addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{
   --paper:#F3F6F4; --sheet:#FFFFFF; --ink:#1E2B32; --muted:#5B6A70;
